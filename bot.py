@@ -14,7 +14,7 @@ from aiogram.types import (
     FSInputFile
 )
 
-TOKEN = os.getenv("BOT_TOKEN")
+TOKEN = os.getenv("8853226830:AAHDbtaj30MPQRotnaQ9BRCdaT7Bii4-o1Q")
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
